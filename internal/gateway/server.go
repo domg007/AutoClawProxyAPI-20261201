@@ -111,6 +111,8 @@ func (s *Server) Handler() http.Handler {
 	// 账号池与登录
 	mux.HandleFunc("GET /api/admin/accounts", s.withPanelAuth(s.handleAdminListAccounts))
 	mux.HandleFunc("POST /api/admin/accounts/import", s.withPanelAuth(s.handleAdminImportAccount))
+	mux.HandleFunc("POST /api/admin/accounts/import-batch", s.withPanelAuth(s.handleAdminImportAccounts))
+	mux.HandleFunc("POST /api/admin/accounts/export", s.withPanelAuth(s.handleAdminExportAccounts))
 	mux.HandleFunc("POST /api/admin/accounts/sms/send", s.withPanelAuth(s.handleAdminSMSSend))
 	mux.HandleFunc("POST /api/admin/accounts/sms/verify", s.withPanelAuth(s.handleAdminSMSVerify))
 	mux.HandleFunc("GET /api/admin/accounts/oauth/captcha", s.withPanelAuth(s.handleAdminOAuthCaptcha))
