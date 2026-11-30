@@ -40,7 +40,7 @@ type smsLoginSession struct {
 	ExpiresAt  time.Time
 }
 
-// Server 聚合多协议 AI 网关、代理池、mihomo 登录节点桥与终端极客风 Web 控制台。
+// Server 聚合多协议 AI 网关、代理池、mihomo 登录节点桥与单页 Web 控制台。
 type Server struct {
 	cfgMgr    *config.Manager
 	pool      *accounts.Pool
